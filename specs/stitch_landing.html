@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2f20d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#181811",
+                        "neutral-dark": "#2a2a1d",
+                        "accent-dark": "#393928"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(24, 24, 17, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Sticky Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-accent-dark/50">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary rounded-lg">
+<span class="material-symbols-outlined text-background-dark text-2xl font-bold">coffee</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tight dark:text-white">MugEpic</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="hover:text-primary transition-colors font-medium" href="#">Mugs</a>
+<a class="hover:text-primary transition-colors font-medium" href="#">Personaliser</a>
+<a class="hover:text-primary transition-colors font-medium" href="#">Mon Compte</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-accent-dark rounded-full px-4 py-2 gap-2">
+<span class="material-symbols-outlined text-slate-400 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-slate-500" placeholder="Rechercher..." type="text"/>
+</div>
+<button class="relative p-2.5 bg-accent-dark rounded-full hover:bg-accent-dark/80 transition-all">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-background-dark text-[10px] font-bold h-5 w-5 flex items-center justify-center rounded-full">3</span>
+</button>
+<button class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden py-16 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary font-bold text-sm mb-6 border border-primary/20">
+                        Nouveautés 2024
+                    </span>
+<h1 class="text-5xl lg:text-7xl font-black mb-6 leading-tight dark:text-white">
+                        Créez votre <br/><span class="text-primary italic">mug épique</span>
+</h1>
+<p class="text-lg text-slate-400 max-w-lg mb-10 leading-relaxed">
+                        Le café est meilleur avec une touche d'humour. Découvrez nos mugs premium pour développeurs et esprits créatifs. Personnalisables à l'infini.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-primary text-background-dark font-bold rounded-full hover:scale-105 transition-transform flex items-center gap-2">
+<span>Personnaliser maintenant</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="px-8 py-4 bg-accent-dark text-white font-bold rounded-full hover:bg-accent-dark/80 transition-all">
+                            Voir la collection
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute inset-0 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="relative aspect-square rounded-xl bg-gradient-to-br from-accent-dark to-background-dark border border-accent-dark flex items-center justify-center p-8 overflow-hidden" data-alt="Modern 3D render of a glossy black coffee mug with vibrant yellow accents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuPs5iDMXn6xHh6ODBy-QcVK69vywj05Dy5yDlyqa_2HbA8mMDwZhL8b3RDLUJ9C2dpmf1-Jz8QCwbxCFtym6GGMRrVdBdLv7FjMW2r2p06BF62FbfesgTrbYQ_QCyAxtQ4JDPXMKKBuaEsJhMTHt8G323E4e5AxL5CSjsXOnfXTjyn-S-h-0g65x4wYYEdxsYxTqbCMuMw9cR94mG5WeeKChl2oebLAysfnr-n7PtCeTTpRWtmcAFtDyNoDwk6nCGfWRkQ-2BLDk')">
+<!-- Simulated floating elements -->
+<div class="absolute top-10 right-10 p-4 bg-background-dark/80 backdrop-blur rounded-lg border border-accent-dark animate-bounce">
+<span class="text-primary font-bold">100% Céramique</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bestsellers Section -->
+<section class="py-20 bg-background-light dark:bg-neutral-dark/30">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-3xl font-bold mb-2">Nos Bestsellers pour Devs</h2>
+<p class="text-slate-400">Le top du top pour vos réunions matinales.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:underline" href="#">
+                        Tout voir <span class="material-symbols-outlined">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="group">
+<div class="relative aspect-square mb-4 rounded-xl overflow-hidden bg-accent-dark">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Ceramic mug with 'It works on my machine' text" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdv3LL3r9NEc4ipO4mZqqHltNPinzHw3T5jy-Lh2AP6tbSp5IVpyWKvNyv98BMwOMOGoU7EKyeftA-yo1wG9-NzGkhV3sN66seDaFHxcrDi4703z5YRP7jYInnFRl_CkO0WWHmyyWyaHziqiV5SVJXbKCBWEHVOHIcSM3AFIi9z3pIbi9Hxq1hZvYHO5NYjUayiHcKI1u56skbpJ0ovE_UaxGjpaPWjB1bT4idGuU0_RgZlxot7Qg41BNThj15Lzhcs0ZZrLddYFM"/>
+<div class="absolute top-4 left-4 bg-primary text-background-dark px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Populaire</div>
+</div>
+<h3 class="font-bold text-lg">Mug 'It works on my machine'</h3>
+<p class="text-slate-400 text-sm mb-3">Le classique indémodable.</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">14,99 €</span>
+<button class="p-2 bg-accent-dark hover:bg-primary hover:text-background-dark transition-colors rounded-lg">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group">
+<div class="relative aspect-square mb-4 rounded-xl overflow-hidden bg-accent-dark">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Mug with coding brackets design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi9v5vHZcwfw5azAFhb7LurOOGvcqa46MLJ875N31TsmIWCytsmpYC4dMlzeNrVBw_ssrz9VrZEOtSkYZNUeG9at4lR5Wg07XO-lAvpgmFzAIE6QmvTj3YQfxVoS4tcEllvO2a5NAl-WsIIMF150L6x-jGcj22UphSuGEYKZsjEwnV7ofUptnP1fHFsuaH0z-AsR464i84a1YGCvJ5Cn6wRULioUX2K1q_1fys1_CZmGnqgYIzl2qb25nliUXUz4y3QypCrHeDja8"/>
+<div class="absolute top-4 left-4 bg-white text-background-dark px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Nouveau</div>
+</div>
+<h3 class="font-bold text-lg">Mug 'I am a &lt;div&gt;'</h3>
+<p class="text-slate-400 text-sm mb-3">Pour ceux qui sont au centre.</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">14,99 €</span>
+<button class="p-2 bg-accent-dark hover:bg-primary hover:text-background-dark transition-colors rounded-lg">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group">
+<div class="relative aspect-square mb-4 rounded-xl overflow-hidden bg-accent-dark">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist mug with git command print" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3cFG0UULBW26uVL0KGmWUT6TDe3QtOuYq3JvED5Mlc5YToddp2d8ahxTpF3DSYhl5-zakzk2xIsUOQZ0ygkJnBs6NoEBN2dw_3CkUknZnYUeBwvyss8nE1WPAvjrM67L9N7zkFx8pnddnqmVucveEHtbwrn6qkJEy1FHEBLnkaw75UABFSPKXkpifh-eLst6Cvp4BOdQRs63xdRuNsGGXYX-YYvBpoCZIojv_xzgHnuOyDnsYxEkbd8ymv-JAeEmVoausYHQBPB4"/>
+</div>
+<h3 class="font-bold text-lg">Mug 'Git commit -m fixed'</h3>
+<p class="text-slate-400 text-sm mb-3">Édition limitée "Hotfix".</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">14,99 €</span>
+<button class="p-2 bg-accent-dark hover:bg-primary hover:text-background-dark transition-colors rounded-lg">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group">
+<div class="relative aspect-square mb-4 rounded-xl overflow-hidden bg-accent-dark">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Colorful mug with CSS is awesome graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-mi8Y1l56yRKEuSl-WxdQ94LRTxoPoB5Ny_MeBOnwGCwbrQDpJomSTtzPvIgFPcF3mlqfWCJKrO_D5_BDoR8CE4gQOVlyzaLlenU3wpBeX-HjkZGPsLkNYpRYUBMKDTydD5RmvqK8d0m-fr13KYveufW7jPw3W9P4LV2LXD_EJL8CCrQeXdDj9g36ywddMF-n3mGTnUzx2JJ6roJQGYqeUnOhRv8uUx1BVMeoQs4tb0UZdkZIO2YBWtaotqOoEuXW1phIcEQmN7k"/>
+</div>
+<h3 class="font-bold text-lg">Mug 'CSS is Awesome'</h3>
+<p class="text-slate-400 text-sm mb-3">Celui qui dépasse du cadre.</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">14,99 €</span>
+<button class="p-2 bg-accent-dark hover:bg-primary hover:text-background-dark transition-colors rounded-lg">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How to Personalize -->
+<section class="py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="text-4xl font-bold mb-4">Comment ça marche ?</h2>
+<p class="text-slate-400">Trois étapes simples pour recevoir votre dose quotidienne d'humour.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-12 relative">
+<!-- Line decoration (desktop only) -->
+<div class="hidden md:block absolute top-1/4 left-[15%] right-[15%] h-0.5 border-t-2 border-dashed border-accent-dark -z-10"></div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="size-20 bg-accent-dark rounded-full flex items-center justify-center mb-6 relative group hover:scale-110 transition-transform">
+<div class="absolute -top-2 -right-2 size-8 bg-primary text-background-dark font-bold rounded-full flex items-center justify-center text-sm">1</div>
+<span class="material-symbols-outlined text-primary text-3xl">touch_app</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Choisissez</h3>
+<p class="text-slate-400">Sélectionnez le modèle de mug parmi notre catalogue de designs pré-conçus.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="size-20 bg-accent-dark rounded-full flex items-center justify-center mb-6 relative group hover:scale-110 transition-transform">
+<div class="absolute -top-2 -right-2 size-8 bg-primary text-background-dark font-bold rounded-full flex items-center justify-center text-sm">2</div>
+<span class="material-symbols-outlined text-primary text-3xl">palette</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Designez</h3>
+<p class="text-slate-400">Ajoutez votre texte, changez les couleurs ou uploadez votre propre logo.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="size-20 bg-accent-dark rounded-full flex items-center justify-center mb-6 relative group hover:scale-110 transition-transform">
+<div class="absolute -top-2 -right-2 size-8 bg-primary text-background-dark font-bold rounded-full flex items-center justify-center text-sm">3</div>
+<span class="material-symbols-outlined text-primary text-3xl">sentiment_very_satisfied</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Savourez</h3>
+<p class="text-slate-400">On imprime en haute qualité et on vous livre en 48h chrono !</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="pb-24 px-6">
+<div class="max-w-7xl mx-auto bg-primary rounded-xl p-12 lg:p-20 relative overflow-hidden flex flex-col items-center text-center">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #000 1px, transparent 0); background-size: 24px 24px;"></div>
+<h2 class="text-background-dark text-4xl lg:text-6xl font-black mb-8 relative z-10">Prêt pour votre <br/>prochaine pause café ?</h2>
+<p class="text-background-dark/80 text-lg mb-10 max-w-xl font-medium relative z-10">Rejoignez plus de 50 000 développeurs satisfaits qui codent avec style.</p>
+<button class="px-10 py-5 bg-background-dark text-white font-bold rounded-full hover:scale-105 transition-transform shadow-2xl relative z-10">
+                    Lancer le configurateur
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-accent-dark/30 py-12 border-t border-accent-dark">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="p-1.5 bg-primary rounded-lg">
+<span class="material-symbols-outlined text-background-dark text-xl font-bold">coffee</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">MugEpic</h2>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">
+                    La destination n°1 pour les mugs décalés qui rendent le bureau un peu plus fun.
+                </p>
+</div>
+<div>
+<h4 class="font-bold mb-4">Navigation</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary" href="#">Boutique</a></li>
+<li><a class="hover:text-primary" href="#">Personnaliser</a></li>
+<li><a class="hover:text-primary" href="#">Bestsellers</a></li>
+<li><a class="hover:text-primary" href="#">Le Blog</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Aide</h4>
+<ul class="space-y-2 text-sm text-slate-400">
+<li><a class="hover:text-primary" href="#">Livraison</a></li>
+<li><a class="hover:text-primary" href="#">Retours</a></li>
+<li><a class="hover:text-primary" href="#">FAQ</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Newsletter</h4>
+<div class="flex gap-2 mb-4">
+<input class="bg-background-dark border-accent-dark rounded-full text-sm px-4 flex-1 focus:ring-primary" placeholder="Votre email" type="email"/>
+<button class="bg-primary text-background-dark p-2 rounded-full">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-white" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-400 hover:text-white" href="#"><span class="material-symbols-outlined">link</span></a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-accent-dark text-center text-xs text-slate-500">
+            © 2024 MugEpic Inc. Fait avec ❤️ et beaucoup de caféine.
+        </div>
+</footer>
+</body></html>
